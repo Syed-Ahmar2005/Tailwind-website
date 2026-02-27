@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>PraRoz - Web Design & Development</title>
+    <link rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="nav-inner">
+        <div class="logo">
+          <span class="logo-orange">PraRoz</span>
+          <span class="logo-dot">◉</span>
+        </div>
+
+        <nav class="menu">
+          <a href="#">HOME</a>
+          <a href="#">ABOUT</a>
+          <a href="#">SERVICE</a>
+          <a href="#">DESIGN</a>
+          <a href="#">CONTACT</a>
+        </nav>
+
+        <div class="search-wrap">
+          <input id="searchInput" placeholder="Type to Search" />
+          <button id="searchBtn">Search</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="syed">
+      <div class="overlay"></div>
+
+      <div class="container">
+        <section class="hero-left">
+          <h2 class="sub">Web Design &</h2>
+          <h1 class="big"><span class="big-white">Development</span></h1>
+          <h3 class="course">Course</h3>
+
+          <p class="desc">
+            Web Design is a specialisation of the design stream. They also use
+            HTML,<br />CSS, WYSIWYG editing software, mark up validators etc.,
+            <br />
+            to create design elements.
+          </p>
+
+          <button class="cta" id="joinBtn">JOIN US</button>
+        </section>
+
+        <aside class="hero-right">
+          <div class="login-card">
+            <div class="login-title">Login Here</div>
+
+            <form id="loginForm" class="login-form">
+              <label class="label">Enter Email Here</label>
+              <input id="email" type="email" placeholder="" />
+
+              <label class="label">Enter Password Here</label>
+              <input id="password" type="password" placeholder=""  />
+
+              <button class="btn-login" type="submit">Login</button>
+            </form>
+
+            <p class="signup">
+              Don't have an account?<br />
+              <a href="#">Sign up here</a>
+            </p>
+
+            <p class="social-text">Log in with</p>
+            <div class="socials">
+              <button aria-label="facebook" class="social">F</button>
+              <button aria-label="instagram" class="social">in</button>
+              <button aria-label="twitter" class="social">t</button>
+              <button aria-label="google" class="social">G</button>
+              <button aria-label="skype" class="social">S</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </main>
+                                  
+    <script src="script.js"></script>
+  </body>
+</html>
